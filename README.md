@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @rogueninjaa
-- 👀 I’m interested in vscode tips and general webdev tips 
-- 🌱 I’m currently learning Python and Html/CSS and JS
 - 📫 How to reach me mohamedazizelhamdani@gmail.com
 
 <!---
