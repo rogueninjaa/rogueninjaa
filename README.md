@@ -13,4 +13,6 @@ I'm a pre-engineering student interested in embedded systems and digital forensi
 
 I'm exploring how firmware works, both by writing it for the ESP32 and by studying how to analyze it in forensics challenges. I'm also taking part in the Purple Team Bootcamp at Securinets FST.
 
-[Get in touch](mailto:mohamedazizelhamdani@gmail.com)
+## Get in touch
+
+[mohamedazizelhamdani@gmail.com](mailto:mohamedazizelhamdani@gmail.com) · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=mohamedazizelhamdani%40gmail.com)
